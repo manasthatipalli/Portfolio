@@ -15,4 +15,6 @@ From the repository root, run `python -m http.server 8000` and open [localhost:8
 - `certificates/` contains the PDFs and preview images.
 - `profile_photo.webp` is my portrait.
 
-The portfolio runs on Vercel. The applications linked from the portfolio are deployed separately.
+## Deployment
+
+Vercel automatically deploys pushes to `main` to [the live portfolio](https://thatipalli-manas-portfolio.vercel.app/). The linked applications are deployed separately.
