@@ -1,0 +1,23 @@
+[
+  {
+    "style": "art",
+    "category": "Sustainability",
+    "title": "Waste to Wealth",
+    "description": "A marketplace connecting households and restaurants with buyers for fruit and vegetable peels.",
+    "stack": "Python · Flask · TensorFlow · Firebase"
+  },
+  {
+    "style": "art blue",
+    "category": "Computer vision",
+    "title": "Predictive Model for Failed Healing Detection",
+    "description": "A machine learning model for predicting failed healing in patients with non-union fractures.",
+    "stack": "Python · Pandas · NumPy · Scikit-learn · TensorFlow · Matplotlib · Seaborn"
+  },
+  {
+    "style": "art forensic",
+    "category": "Digital forensics",
+    "title": "Transforming Crime Scene Investigations Through the Integration of Artificial Intelligence in Digital Forensics",
+    "description": "An AI-powered digital forensics application that analyzes video evidence, classifies criminal activities, detects weapons, extracts key evidence frames, verifies evidence integrity and generates forensic reports.",
+    "stack": "Python · PyTorch · YOLOv8 · CLIP · OpenCV · Streamlit · NumPy · Pandas · Matplotlib"
+  }
+]

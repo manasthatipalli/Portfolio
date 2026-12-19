@@ -1,0 +1,12 @@
+{
+  "builds": [
+    {"src": "wsgi.py", "use": "@vercel/python", "config": {"includeFiles": "{index.html,projects.json,settings.py,views.py,urls.py}"}},
+    {"src": "app.js", "use": "@vercel/static"},
+    {"src": "profile_photo.webp", "use": "@vercel/static"},
+    {"src": "certificates/**", "use": "@vercel/static"}
+  ],
+  "routes": [
+    {"handle": "filesystem"},
+    {"src": "/(.*)", "dest": "/wsgi.py"}
+  ]
+}

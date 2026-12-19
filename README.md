@@ -1,20 +1,28 @@
 # Thatipalli Manas | Data Analytics & Machine Learning
 
-[View my portfolio](https://thatipalli-manas-portfolio.vercel.app/)
+[Visit the portfolio](https://thatipalli-manas-portfolio.vercel.app/)
 
-Explore my projects in waste sorting, X-ray analysis and digital forensics. Each project card opens a summary with links to the application and source code. The site also includes my skills, virtual experience, certifications and hackathon work.
+Explore projects in waste sorting, fracture healing prediction and digital forensics. The site includes interactive project summaries, virtual experience, hackathon work and certificates.
 
 ## Run locally
 
-From the repository root, run `python -m http.server 8000` and open [localhost:8000](http://localhost:8000/). No build step or package installation is required.
+Use Python 3.12 in a virtual environment. From the repository root run
 
-## Site structure
+```sh
+python -m pip install -r requirements.txt
+python manage.py check
+python manage.py test
+python manage.py runserver
+```
 
-- `index.html` contains the page content and styles.
-- `app.js` draws the project illustrations and opens project and certificate previews.
-- `certificates/` contains the PDFs and preview images.
-- `profile_photo.webp` is my portrait.
+Open [localhost:8000](http://localhost:8000/).
+
+## How it works
+
+Django routes requests through `urls.py`. The home view reads project data from `projects.json` and renders the cards in `index.html`. Keep their order aligned with the interactive previews in `app.js`. The portrait and certificate files are public assets.
+
+The site has no database, logins or sessions. It uses a temporary key per process unless DJANGO_SECRET_KEY is set. Configure a stable secret in the deployment environment before adding signed data or sessions.
 
 ## Deployment
 
-Vercel automatically deploys pushes to `main` to [the live portfolio](https://thatipalli-manas-portfolio.vercel.app/). The linked applications are deployed separately.
+Vercel automatically deploys pushes to `main`. The Python function runs Django through `wsgi.py`. Vercel serves JavaScript, the portrait and certificates directly. The linked applications are deployed separately.
